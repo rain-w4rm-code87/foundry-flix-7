@@ -66,3 +66,4 @@ Yes. Open multiple shots as separate tabs and switch between them, with each tab
 Foundry Flix 7 is a product of Foundry. Windows is a trademark of Microsoft Corporation. All other product names are trademarks of their respective owners.
 
 <!-- m:22da721486 -->
+
